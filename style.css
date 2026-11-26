@@ -1,4 +1,291 @@
 
+/* =====================================
+   ANTX.LAB - GLOBAL DESIGN SYSTEM
+===================================== */
+
+:root {
+    --bg: #080B12;
+    --bg-secondary: #0B0F19;
+    --card: #0D121E;
+    --blue: #2864F5;
+    --blue-light: #4D83FF;
+    --white: #FFFFFF;
+    --text: #A1A1AA;
+    --border: rgba(255,255,255,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(8,11,18,0.94);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #A1A1AA;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--white);
+}
+
+.nav-menu a.active {
+    position: relative;
+}
+
+.nav-menu a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+    width: 100%;
+    height: 2px;
+    background: var(--blue);
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 24px;
+    background: var(--blue);
+    color: var(--white);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #174ED0;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(40,100,245,0.2);
+}
+
+/* MOBILE MENU */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--white);
+}
+
+/* HERO */
+
+.page-hero {
+    background:
+        radial-gradient(
+            ellipse at 75% 35%,
+            rgba(40,100,245,0.12),
+            transparent 55%
+        ),
+        var(--bg);
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--blue-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-description {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.page-hero h1 {
+    color: var(--white);
+}
+
+/* SECTIONS */
+
+.section-padding {
+    padding: 110px 0;
+}
+
+.section-heading {
+    max-width: 750px;
+}
+
+.section-heading h2 {
+    margin: 25px 0;
+    color: var(--white);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.section-heading h2 span {
+    color: var(--blue);
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 0 25px;
+    background: #06080E;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer-content p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: #717987;
+    font-size: 11px;
+}
+
+/* RESPONSIVE GLOBAL */
+
+@media (max-width: 850px) {
+    .navbar {
+        min-height: 80px;
+    }
+
+    .navbar > .btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #080B12;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
 /* =================================
    ABOUT PAGE
 ================================= */
@@ -1125,4 +1412,424 @@
     .contact-bottom {
         padding: 65px 0;
     }
+}
+
+/* =====================================
+   PROJECT SCREENSHOTS - FINAL
+===================================== */
+
+.portfolio-cover {
+    isolation: isolate;
+}
+
+.mockup-browser {
+    position: relative;
+    z-index: 1;
+}
+
+.project-screenshot {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top center;
+    background: #111827;
+    transition: transform 0.5s ease;
+}
+
+.portfolio-card:hover .project-screenshot {
+    transform: scale(1.035);
+}
+
+.planetcell-cover .mockup-browser {
+    width: 82%;
+}
+
+.planetcell-cover .project-screenshot {
+    border-radius: 0 0 8px 8px;
+}
+
+.eleir-cover {
+    padding: 30px;
+}
+
+.eleir-screenshot {
+    width: 78%;
+    height: 300px;
+    border-radius: 9px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.4);
+}
+
+.portfolio-open {
+    z-index: 3;
+}
+
+@media (max-width: 800px) {
+
+    .planetcell-cover .mockup-browser {
+        width: 88%;
+    }
+
+    .project-screenshot {
+        height: 230px;
+    }
+
+    .eleir-screenshot {
+        width: 85%;
+        height: 250px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .project-screenshot {
+        height: 190px;
+    }
+
+    .eleir-cover {
+        padding: 18px;
+    }
+
+    .eleir-screenshot {
+        width: 90%;
+        height: 220px;
+    }
+
+}
+
+/* =====================================
+   HEADER FIX - ANTX.LAB
+===================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(8, 11, 18, 0.96);
+    backdrop-filter: blur(18px);
+}
+
+.navbar {
+    min-height: 95px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    display: inline-block;
+    color: #A1A1AA;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #FFFFFF;
+}
+
+.nav-menu a.active::after {
+    bottom: -8px;
+}
+
+.navbar > .btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (min-width: 851px) {
+    .nav-menu {
+        display: flex !important;
+    }
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+}
+
+/* =====================================
+   FINAL HEADER STANDARDIZATION
+===================================== */
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #A1A1AA;
+    white-space: nowrap;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #FFFFFF;
+}
+
+.nav-menu a.active::after {
+    bottom: -8px;
+}
+
+@media (min-width: 851px) {
+    .nav-menu {
+        display: flex !important;
+    }
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        position: relative;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #080B12;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+}
+
+/* =====================================
+   ANTX.LAB - OFFICIAL HEADER
+===================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(8,11,18,0.96);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.navbar {
+    min-height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #A1A1AA;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #FFFFFF;
+}
+
+.nav-links .nav-contact {
+    display: inline-flex;
+    padding: 13px 20px;
+    background: #2864F5;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.nav-links .nav-contact:hover {
+    background: #174ED0;
+    transform: translateY(-2px);
+}
+
+/* MOBILE */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 22px;
+    height: 2px;
+    background: #FFFFFF;
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        min-height: 80px;
+    }
+
+    .logo img {
+        width: 58px;
+        height: 58px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #080B12;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links .nav-contact {
+        display: inline-flex;
+    }
+}
+
+/* =====================================
+   JAVASCRIPT INTERACTIONS
+===================================== */
+
+.header {
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+    background: rgba(8, 11, 18, 0.98);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* MENU HAMBURGER */
+
+.menu-toggle.active span:first-child {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:last-child {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.menu-toggle span {
+    transition: 0.3s ease;
+}
+
+/* ENTRADA DOS ELEMENTOS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
 }
