@@ -1,13 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080B12">
 
-    <meta name="description" content="Explore selected digital projects developed by ANTX.LAB. Websites and digital experiences built with strategy and creativity.">
+    <meta name="description" content="Explore selected digital projects by ANTX.LAB. Websites and digital experiences designed to help businesses grow.">
 
     <title>Projects | ANTX.LAB</title>
 
@@ -26,10 +25,10 @@
         <div class="container navbar">
 
             <a href="index.html" class="logo">
-                <img src="assets/images/logo.jpeg" alt="ANTX.LAB">
+                <img src="assets/images/logo.jpeg" alt="ANTX.LAB Logo">
             </a>
 
-            <nav class="nav-menu">
+            <nav class="nav-menu" id="main-navigation">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Services</a>
@@ -38,11 +37,17 @@
                 <a href="contact.html">Contact</a>
             </nav>
 
-            <a href="contact.html" class="btn">
+            <a href="contact.html" class="btn header-cta">
                 Let's Talk <span>↗</span>
             </a>
 
-            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
                 <span></span>
                 <span></span>
                 <span></span>
@@ -53,244 +58,243 @@
 
 
     <!-- HERO -->
-    <section class="page-hero projects-hero">
+    <main>
 
-        <div class="container">
+        <section class="page-hero projects-hero">
+            <div class="container">
 
-            <div class="page-hero-content">
+                <div class="page-hero-content">
 
-                <span class="hero-label">
-                    OUR PORTFOLIO / 2026
-                </span>
+                    <span class="hero-label">
+                        OUR PORTFOLIO / 2026
+                    </span>
 
-                <h1>
-                    Digital work.<br>
-                    <span>Real impact.</span>
-                </h1>
+                    <h1>
+                        Digital work.<br>
+                        <span>Real impact.</span>
+                    </h1>
 
-                <p class="hero-description">
-                    A selection of digital experiences designed to
-                    transform ideas into meaningful online presence.
-                    Every project reflects our commitment to strategy,
-                    creativity and technology.
-                </p>
+                    <p class="hero-description">
+                        A selection of digital experiences designed to
+                        transform ideas into meaningful online presence.
+                        Every project reflects our commitment to strategy,
+                        creativity and technology.
+                    </p>
 
-                <a href="#portfolio" class="btn">
-                    Explore Projects <span>↓</span>
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PORTFOLIO -->
-    <section class="portfolio-section section-padding" id="portfolio">
-
-        <div class="container">
-
-            <div class="section-heading">
-
-                <span class="hero-label">
-                    SELECTED PROJECTS
-                </span>
-
-                <h2>
-                    Built with purpose.<br>
-                    <span>Designed to perform.</span>
-                </h2>
-
-                <p>
-                    Different businesses. Different challenges.
-                    One commitment to creating better digital experiences.
-                </p>
-
-            </div>
-
-
-            <div class="portfolio-grid">
-
-
-                <!-- PROJECT 01 - PLANETCELL -->
-                <article class="portfolio-card">
-
-                    <a
-                        href="https://planetcelllimeira.com.br/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="portfolio-cover planetcell-cover"
-                        aria-label="Visit PlanetCell website"
-                    >
-
-                        <div class="mockup-browser">
-
-                            <div class="browser-bar">
-
-                                <div class="browser-dots">
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-
-                                <div class="browser-address">
-                                    planetcelllimeira.com.br
-                                </div>
-
-                            </div>
-
-                            <img
-                                src="assets/images/planetcell-preview.png"
-                                alt="PlanetCell website preview"
-                                class="project-screenshot"
-                            >
-
-                        </div>
-
-                        <span class="portfolio-open">
-                            LIVE PROJECT ↗
-                        </span>
-
+                    <a href="#portfolio" class="btn">
+                        Explore Projects <span>↓</span>
                     </a>
 
+                </div>
 
-                    <div class="portfolio-info">
+                <div class="hero-decoration" aria-hidden="true">
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
+                    <div class="hero-glow"></div>
+                </div>
 
-                        <div class="portfolio-meta">
-                            <span>01 / BUSINESS WEBSITE</span>
-                            <span>BRAZIL</span>
-                        </div>
+            </div>
+        </section>
 
-                        <h3>PlanetCell</h3>
 
-                        <p>
-                            A digital presence developed for a
-                            technical assistance business, combining
-                            a modern interface, clear communication
-                            and accessible contact channels.
-                        </p>
+        <!-- PORTFOLIO -->
+        <section class="portfolio-section section-padding" id="portfolio">
 
-                        <div class="portfolio-tags">
-                            <span>Web Design</span>
-                            <span>Responsive</span>
-                            <span>Digital Presence</span>
-                        </div>
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="hero-label">SELECTED PROJECTS</span>
+
+                    <h2>
+                        Built with purpose.<br>
+                        <span>Designed to perform.</span>
+                    </h2>
+
+                    <p>
+                        Different businesses. Different challenges.
+                        One commitment to creating better digital experiences.
+                    </p>
+                </div>
+
+
+                <div class="portfolio-grid">
+
+                    <!-- PLANETCELL -->
+                    <article class="portfolio-card">
 
                         <a
                             href="https://planetcelllimeira.com.br/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="portfolio-link"
+                            class="portfolio-cover planetcell-cover"
+                            aria-label="Visit PlanetCell website"
                         >
-                            Visit Live Website <span>↗</span>
+
+                            <div class="mockup-browser">
+
+                                <div class="browser-bar">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+
+                                    <div class="browser-address">
+                                        planetcelllimeira.com.br
+                                    </div>
+                                </div>
+
+                                <img
+                                    src="assets/images/planetcell-preview.png"
+                                    alt="Preview of the PlanetCell website"
+                                    class="project-screenshot"
+                                    loading="lazy"
+                                >
+
+                            </div>
+
+                            <span class="portfolio-open">
+                                LIVE PROJECT ↗
+                            </span>
+
                         </a>
 
-                    </div>
 
-                </article>
+                        <div class="portfolio-info">
 
+                            <div class="portfolio-meta">
+                                <span>01 / BUSINESS WEBSITE</span>
+                                <span>BRAZIL</span>
+                            </div>
 
+                            <h3>PlanetCell</h3>
 
-                <!-- PROJECT 02 - ELEIR -->
-                <article class="portfolio-card">
+                            <p>
+                                A digital presence developed for a mobile
+                                device repair and accessories business.
+                                Featuring a modern interface, clear
+                                communication and accessible contact channels.
+                            </p>
 
-                    <a
-                        href="https://rafinhaantony.github.io/terapias-holisticas-eleir/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="portfolio-cover eleir-cover"
-                        aria-label="Visit Eleir website"
-                    >
+                            <div class="portfolio-tags">
+                                <span>Web Design</span>
+                                <span>Responsive</span>
+                                <span>Digital Presence</span>
+                            </div>
 
-                        <img
-                            src="assets/images/eleir-preview.png"
-                            alt="Eleir holistic therapies website preview"
-                            class="project-screenshot eleir-screenshot"
-                        >
+                            <a
+                                href="https://planetcelllimeira.com.br/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="portfolio-link"
+                            >
+                                Visit Live Website <span>↗</span>
+                            </a>
 
-                        <span class="portfolio-open">
-                            LIVE PROJECT ↗
-                        </span>
-
-                    </a>
-
-
-                    <div class="portfolio-info">
-
-                        <div class="portfolio-meta">
-                            <span>02 / WELLNESS WEBSITE</span>
-                            <span>BRAZIL</span>
                         </div>
 
-                        <h3>Eleir</h3>
+                    </article>
 
-                        <p>
-                            A calming digital experience created
-                            for a holistic therapy brand, bringing
-                            together minimalist design, natural
-                            colors and an elegant visual identity.
-                        </p>
 
-                        <div class="portfolio-tags">
-                            <span>Web Design</span>
-                            <span>Brand Experience</span>
-                            <span>Responsive</span>
-                        </div>
+                    <!-- ELEIR -->
+                    <article class="portfolio-card">
 
                         <a
                             href="https://rafinhaantony.github.io/terapias-holisticas-eleir/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="portfolio-link"
+                            class="portfolio-cover eleir-cover"
+                            aria-label="Visit Eleir website"
                         >
-                            Visit Live Website <span>↗</span>
+
+                            <img
+                                src="assets/images/eleir-preview.png"
+                                alt="Preview of the Eleir holistic therapies website"
+                                class="project-screenshot eleir-screenshot"
+                                loading="lazy"
+                            >
+
+                            <span class="portfolio-open">
+                                LIVE PROJECT ↗
+                            </span>
+
                         </a>
 
-                    </div>
 
-                </article>
+                        <div class="portfolio-info">
 
+                            <div class="portfolio-meta">
+                                <span>02 / WELLNESS WEBSITE</span>
+                                <span>BRAZIL</span>
+                            </div>
+
+                            <h3>Eleir</h3>
+
+                            <p>
+                                A calming digital experience created
+                                for a holistic therapy brand, combining
+                                minimalist design, natural colors and
+                                an elegant visual identity.
+                            </p>
+
+                            <div class="portfolio-tags">
+                                <span>Web Design</span>
+                                <span>Brand Experience</span>
+                                <span>Responsive</span>
+                            </div>
+
+                            <a
+                                href="https://rafinhaantony.github.io/terapias-holisticas-eleir/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="portfolio-link"
+                            >
+                                Visit Live Website <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
 
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- PHILOSOPHY -->
-    <section class="portfolio-philosophy section-padding">
+        <!-- PHILOSOPHY -->
+        <section class="portfolio-philosophy section-padding">
 
-        <div class="container">
+            <div class="container">
 
-            <div class="portfolio-philosophy-content">
+                <div class="portfolio-philosophy-content">
 
-                <span class="hero-label">
-                    OUR APPROACH
-                </span>
+                    <span class="hero-label">OUR APPROACH</span>
 
-                <h2>
-                    We don't just build websites.
-                    We create <span>digital opportunities.</span>
-                </h2>
+                    <h2>
+                        We don't just build websites.
+                        We create <span>digital opportunities.</span>
+                    </h2>
 
-                <p>
-                    Every business has a story worth telling.
-                    Our role is to translate that story into
-                    digital experiences that connect brands
-                    with people and open new possibilities.
-                </p>
+                    <p>
+                        Every business has a story worth telling.
+                        Our role is to translate that story into
+                        digital experiences that connect brands
+                        with people and open new possibilities.
+                    </p>
 
-                <a href="contact.html" class="btn">
-                    Start a Project <span>↗</span>
-                </a>
+                    <a href="contact.html" class="btn">
+                        Start a Project <span>↗</span>
+                    </a>
+
+                </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
 
     <!-- FOOTER -->
@@ -301,7 +305,7 @@
             <div class="footer-content">
 
                 <a href="index.html" class="logo">
-                    <img src="assets/images/logo.jpeg" alt="ANTX.LAB">
+                    <img src="assets/images/logo.jpeg" alt="ANTX.LAB Logo">
                 </a>
 
                 <p>
